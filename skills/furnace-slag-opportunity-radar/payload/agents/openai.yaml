@@ -1,0 +1,21 @@
+version: "3.1.1"
+interface:
+  display_name: 保标·炉渣商机雷达
+  display_name_en: Furnace Slag Opportunity Radar
+  short_description: 检索炉渣交易与服务线索，区分来源、买卖方向、处置利用和设备工程。
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.svg
+  default_prompt: 使用 $furnace-slag-opportunity-radar 查询炉渣商机，默认全国近30天第1页10条；区分材料交易、处置/运输服务和设备工程，分析最多5页样本。
+display_name: 保标·炉渣商机雷达
+display_name_en: Furnace Slag Opportunity Radar
+short_description: 检索炉渣交易与服务线索，区分来源、买卖方向、处置利用和设备工程。
+description: 检索炉渣采购、销售、处置、运输与综合利用招采信息；默认全国近30天第1页10条，分析近6个月最多5页，不自动全量翻页或逐条读取详情/附件。
+default_prompt: 使用 $furnace-slag-opportunity-radar 查询炉渣商机，默认全国近30天第1页10条；区分材料交易、处置/运输服务和设备工程，分析最多5页样本。
+examples_zh:
+  - 查全国近30天炉渣相关招采，默认只看第1页，按来源、交易方向和项目类型分类并附原文链接。
+  - 查内蒙古近30天燃煤炉渣销售、炉底渣处置及运输项目，核对谁供料、谁付费和合同责任。
+  - 分析河北近6个月钢渣、高炉渣和焚烧炉渣商机样本，披露实际页数和条数，区分原料交易、综合利用服务与设备工程。
+examples_en:
+  - Find nationwide furnace-slag opportunities from the past 30 days, starting with page one and classifying source, transaction direction, and project type with source links.
+  - Search Inner Mongolia for coal-combustion slag sales, bottom-ash disposal, and transport projects; verify supply, payment, and contract responsibilities.
+  - Analyze a sample of Hebei steel slag, blast-furnace slag, and incinerator slag opportunities from the past six months, disclose pages and records, and separate material deals, utilization services, and plant projects.
